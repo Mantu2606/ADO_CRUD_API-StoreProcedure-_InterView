@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|c:\\users\\client\\desktop\\interview practice\\crud_api_ado\\mantuapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|solutionrelative:mantuapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|c:\\users\\client\\desktop\\interview practice\\crud_api_ado\\mantuapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|solutionrelative:mantuapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|c:\\users\\client\\desktop\\interview practice\\crud_api_ado\\mantuapi\\dal\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|solutionrelative:mantuapi\\dal\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|c:\\users\\client\\desktop\\interview practice\\crud_api_ado\\mantuapi\\dal\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|solutionrelative:mantuapi\\dal\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|c:\\users\\client\\desktop\\interview practice\\crud_api_ado\\mantuapi\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|solutionrelative:mantuapi\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|c:\\users\\client\\desktop\\interview practice\\crud_api_ado\\mantuapi\\model\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|solutionrelative:mantuapi\\model\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|c:\\users\\client\\desktop\\interview practice\\crud_api_ado\\mantuapi\\model\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|solutionrelative:mantuapi\\model\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|c:\\users\\client\\desktop\\interview practice\\crud_api_ado\\mantuapi\\model\\habbits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BE4BCB8-3F95-4508-9B75-04E0CBFDE61C}|MantuAPi\\MantuAPi.csproj|solutionrelative:mantuapi\\model\\habbits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "MantuAPi\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\Controllers\\UserController.cs",
+              "RelativeToolTip": "MantuAPi\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAswDUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T09:44:09.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\DAL\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "MantuAPi\\DAL\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\DAL\\IUserRepository.cs",
+              "RelativeToolTip": "MantuAPi\\DAL\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:41:13.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\Program.cs",
+              "RelativeDocumentMoniker": "MantuAPi\\Program.cs",
+              "ToolTip": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\Program.cs",
+              "RelativeToolTip": "MantuAPi\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAiwCwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T10:56:26.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\DAL\\UserRepository.cs",
+              "RelativeDocumentMoniker": "MantuAPi\\DAL\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\DAL\\UserRepository.cs",
+              "RelativeToolTip": "MantuAPi\\DAL\\UserRepository.cs",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAcwMgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T09:45:28.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\Model\\User.cs",
+              "RelativeDocumentMoniker": "MantuAPi\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\Model\\User.cs",
+              "RelativeToolTip": "MantuAPi\\Model\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:34:31.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\Model\\UserDto.cs",
+              "RelativeDocumentMoniker": "MantuAPi\\Model\\UserDto.cs",
+              "ToolTip": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\Model\\UserDto.cs",
+              "RelativeToolTip": "MantuAPi\\Model\\UserDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA1wAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T10:21:05.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Location.cs",
+              "DocumentMoniker": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\Model\\Location.cs",
+              "RelativeDocumentMoniker": "MantuAPi\\Model\\Location.cs",
+              "ToolTip": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\Model\\Location.cs",
+              "RelativeToolTip": "MantuAPi\\Model\\Location.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T10:21:14.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Habbits.cs",
+              "DocumentMoniker": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\Model\\Habbits.cs",
+              "RelativeDocumentMoniker": "MantuAPi\\Model\\Habbits.cs",
+              "ToolTip": "C:\\Users\\Client\\Desktop\\INTERVIEW PRACTICE\\Crud_API_Ado\\MantuAPi\\Model\\Habbits.cs",
+              "RelativeToolTip": "MantuAPi\\Model\\Habbits.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T10:21:38.081Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
